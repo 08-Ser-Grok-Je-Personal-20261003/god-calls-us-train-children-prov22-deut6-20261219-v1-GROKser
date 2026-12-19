@@ -1,0 +1,71 @@
+title: 资料与核对
+h1: 资料来源 · 逐字核对 · 界限
+lead: 信经与信条只从 ccifellowship.org 的文本注入，经文只用和合本。此页写明核对怎样做，以及哪些话只是一般背景、释义或意译。
+badges: 逐字核对｜来源清单｜一般知识已标明｜威斯敏斯特仅意译
+---
+<section>
+<h2 id="how">怎样保证逐字</h2>
+<ol>
+<li><b>只注入，不手打信条。</b>三大信经、海德堡要理问答、比利时信条、多特信经来自 <code>data/bop.json</code>（由 ccifellowship.org 页面解析）。和合本来自 getbible.net 的 <code>cus</code>。讲章里的引句用宏生成；构建时若片段不是来源的子串，构建会失败。</li>
+<li><b>再独立抓一次。</b><code>tools/verify.py</code> 在线重抓相关页面，把站内文字块与引句去掉脚注号、标签和空白后比对。</li>
+</ol>
+<p>自行复核：<code>python3 tools/verify.py</code>，然后 <code>python3 tools/build.py</code>，把报告写入本页。结果文件是 <code>reports/verify.json</code> 与 <code>reports/verify.txt</code>。</p>
+</section>
+
+<section>
+<h2 id="report">核对报告</h2>
+{{verify:report}}
+</section>
+
+<section>
+<h2 id="cci">用了 ccifellowship.org 的哪些部分</h2>
+<div class="table-wrap wide"><table><thead><tr><th>内容</th><th>页面</th><th>在本站</th></tr></thead><tbody>
+<tr><td>使徒信经、尼西亚信经、亚他那修信经</td><td><a href="https://ccifellowship.org/books/book-of-praise/creeds">普世信经目录</a>及其三页</td><td><a href="creeds.html">背诵</a>、<a href="compare.html">对比</a></td></tr>
+<tr><td>海德堡要理问答</td><td><a href="https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism">要理问答</a></td><td><a href="hc.html">全文</a>与<a href="tfu.html">精选</a></td></tr>
+<tr><td>比利时信条</td><td><a href="https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession">比利时信条</a></td><td><a href="bc.html">全文</a>与精选</td></tr>
+<tr><td>多特信经</td><td><a href="https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort">多特信经</a></td><td><a href="cd.html">全文</a>与精选</td></tr>
+</tbody></table></div>
+<h3 id="srcpages">信经简介等被引用的页面</h3>
+<p class="sermon-note">下表只列出内容里实际用宏引用过的页面。片段在构建时与存档比对，并在核对脚本中与在线页面比对。</p>
+{{srclist:list}}
+<h3 id="used">讲章与专题直接引用的条文</h3>
+{{usedlist:list}}
+</section>
+
+<section>
+<h2 id="other">其他资料</h2>
+<div class="table-wrap wide"><table><thead><tr><th>资料</th><th>用途</th><th>状态</th></tr></thead><tbody>
+<tr><td>和合本，getbible.net 的 cus</td><td>申命记、箴言，以及页内其他经文</td><td>核对脚本会按节在线重抓比对。诗篇8:7–8 在该数据中只显示「a」，本站未附这两节。以弗所书6:3 同样只显示「a」，本站只附6:1–2、4</td></tr>
+<tr><td>本站手绘示意图</td><td>摩押平原与约旦河东岸；所罗门时期耶路撒冷家庭与城门</td><td>非比例、非疆界。标签写在色块内</td></tr>
+<tr><td>ccifellowship.org 上信经页的简介，以及洛杉矶改革宗恩约教会「我们的信仰」中的一句</td><td>信经对比页的历史说明</td><td>只以宏引用，并在线核对</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 id="not">没有当作引文的内容</h2>
+<div class="callout warn"><b class="t">以下是整理、释义或意译，不是逐字引文</b>
+<ul>
+<li><b>年代。</b>出埃及与申命记年代有早晚两说，讲台宜说「出埃及后第四十年」。箴言成书过程为通行导论结论，宜说「约」。</li>
+<li><b>希伯来文字词。</b>chanak、na'ar、al-pi darko、shema、shanan 是通行释经知识。与「上颚」有关的词源推测已标明，讲台不宜断言。</li>
+<li><b>威斯敏斯特信条与大小要理。</b>只在<a href="tfu.html#wcf">信条精选</a>作意译，无引号。大要理问答第129–130问引用前须核对原文。</li>
+<li><b>加尔文。</b>只作释义，不给出逐字引文。</li>
+<li><b>诗歌。</b>韵诗第8、29、25篇（1–5节）、23篇，只列编号。韵诗与诗篇篇号的对应是假定。所附诗篇是和合本经文，不是歌词。</li>
+<li><b>地图。</b>手绘示意图，不按比例。人物与建筑为艺术化表现。</li>
+<li><b>管教。</b>只讲原则，不提供体罚细节；须合乎当地法律。</li>
+<li><b>三大信经的其他中文译本</b>可能用字不同。本站只采用 ccifellowship.org 的文本。</li>
+</ul></div>
+<div class="callout hard"><b class="t">源站简介里的一处编号</b><p>ccifellowship.org 对亚他那修信经的简介称第二部分包括第29–43点，正文编号止于第42点。本站照录，不自行改正。</p></div>
+</section>
+
+<section>
+<h2 id="limits">使用上的限制</h2>
+<ul>
+<li>示意图的箭头不是实测路线。</li>
+<li>讲章的教义不挂在某一个出埃及年代换算上。</li>
+<li>管教不是体罚手册。被伤害的孩子需要保护。</li>
+<li>朗读使用浏览器的语音合成，站内没有录音。</li>
+<li>若 ccifellowship.org 日后改字，请重跑抓取与 <code>tools/verify.py</code>。</li>
+<li>站点放在仓库根目录，已含 <code>.nojekyll</code>。页面与样式都用相对链接，因此也可以放在 GitHub Pages 的子路径下。</li>
+</ul>
+<p>内容所据的讲章稿日期为 2026-12-19（北京时间）。本页的核对时间以报告内的时间为准。</p>
+</section>
