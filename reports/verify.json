@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-05 19:55:19 Asia/Taipei (UTC+8)",
+ "generated": "2026-12-19 17:11:18 Asia/Taipei (UTC+8)",
  "live_pages": 159,
  "checks": {
-  "引句(quote)": {
-   "total": 70,
-   "pass": 70
-  },
   "经文引证列表(refs)": {
-   "total": 265,
-   "pass": 265
+   "total": 241,
+   "pass": 241
   },
   "比利时 条文块": {
-   "total": 50,
-   "pass": 50
+   "total": 39,
+   "pass": 39
   },
   "多特 条文块": {
-   "total": 73,
-   "pass": 73
+   "total": 74,
+   "pass": 74
+  },
+  "引句(quote)": {
+   "total": 41,
+   "pass": 41
   },
   "站内/外部页面片段": {
    "total": 14,
@@ -35,8 +35,8 @@
    "pass": 3
   },
   "海德堡 问答块": {
-   "total": 156,
-   "pass": 156
+   "total": 142,
+   "pass": 142
   },
   "完整性: HC=129": {
    "total": 1,
@@ -51,8 +51,8 @@
    "pass": 1
   },
   "圣经和合本(getbible 在线)": {
-   "total": 106,
-   "pass": 106
+   "total": 42,
+   "pass": 42
   }
  },
  "failures": [],
